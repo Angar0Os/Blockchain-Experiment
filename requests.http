@@ -1,0 +1,22 @@
+@baseUrl = http://127.0.0.1:5000
+
+###
+
+GET {{baseUrl}}/chain
+
+###
+
+POST {{baseUrl}}/transactions/new
+Content-Type: application/json
+
+{
+    "sender": "Alice",
+    "recipient": "Charlie",
+    "amount": 75
+}
+
+###
+GET {{baseUrl}}/mine
+
+###
+GET {{baseUrl}}/chain
